@@ -12,14 +12,18 @@
       * Realizar firma digital por una entidad certificada.
       * Respaldo de documentos en una carpeta digital y enviados al mail del cliente.
 
-* Objetivo3
+* Desembolso: la entrega al cliente del monto aprobado.
     * _Criterios de exito_
-      * Llenado corecto de datos personales.
-      * Subida de documentos e imagenes requeridas.
-      * Validacion de reglas de admisibilidad de los datos.
+      * Se debe completar la transferencia a la cuenta del cliente independiente a la entidad bancaria.
+      * Transferencia en linea y disponible 24/7
 
-* Objetivo4
+* Cobranza: notificacion al cliente de vencimiento futuro de una cuota.
     * _Criterios de exito_
-      * Llenado corecto de datos personales.
-      * Subida de documentos e imagenes requeridas.
-      * Validacion de reglas de admisibilidad de los datos.
+      * Notificacion a través de cualquier canal digital.
+      * Orientacion de metodos de pago al cliente.
+
+* Pago de cuotas: 
+    * _Criterios de exito_
+      * El pago debe seguir distintas reglas definidas por la institución.
+      * El pago debe de ser informado al sistema y confirmado al cliente.
+
