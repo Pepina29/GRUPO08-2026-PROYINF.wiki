@@ -1,4 +1,6 @@
 # **WIKI Grupo 16**
 Los elementos trabajados son los siguientes:
 
-* **[Diagrama de contexto](diagrama-de-contexto)**
+* **[Objetivos y criterios de éxito](objetivos-y-criterios-de-exito)**
+* **[Actores relevantes y Diagrama de contexto](actores-relevantes-y-diagrama-de-contexto)**
+* **[Modelo de dominio](modelo-de-dominio)**
