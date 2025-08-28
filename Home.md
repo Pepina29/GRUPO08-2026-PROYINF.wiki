@@ -1,4 +1,4 @@
-# **WIKI Grupo 16**
+# **Wiki Grupo 16**
 Los elementos trabajados son los siguientes:
 
 * **[Objetivos y criterios de éxito](objetivos-y-criterios-de-exito)**
