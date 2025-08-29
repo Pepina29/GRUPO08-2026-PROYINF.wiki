@@ -5,4 +5,4 @@
   - Software que valida la solicitud de préstamo del cliente.
 
 ## Diagrama de contexto:
-<img width="943" height="788" alt="Diagrama en blanco" src="https://github.com/user-attachments/assets/6bd69989-e31f-4de3-8ac9-9dbc3660d045" />
+<img width="937" height="709" alt="diadomino" src="https://github.com/user-attachments/assets/95164f34-bdee-44d5-beae-0c38da73899e" />
