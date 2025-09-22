@@ -1,7 +1,7 @@
 # **Historias de usuario**
 Se presentan por separado los diagrama de secuencia para las distintas historias de usuario.
 
-* **[HU 1](hu-1)**
-* **[HU 2](hu-2)**
-* **[HU 3](hu-3)**
-* **[HU 4](hu-4)**
+* **[Diagrama - HU 1](hu-1)**
+* **[Diagrama - HU 2](hu-2)**
+* **[Diagrama - HU 3](hu-3)**
+* **[Diagrama - HU 4](hu-4)**
