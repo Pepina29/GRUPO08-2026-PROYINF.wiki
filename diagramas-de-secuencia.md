@@ -1,5 +1,5 @@
 # **Historias de usuario**
-Los elementos trabajados son los siguientes:
+Se presentan por separado los diagrama de secuencia para las distintas historias de usuario.
 
 * **[HU 1](hu-1)**
 * **[HU 2](hu-2)**
