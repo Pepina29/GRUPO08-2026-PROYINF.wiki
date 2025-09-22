@@ -5,3 +5,4 @@ Los elementos trabajados son los siguientes:
 * **[Actores relevantes y Diagrama de contexto](actores-relevantes-y-diagrama-de-contexto)**
 * **[Modelo de dominio](modelo-de-dominio)**
 * **[Evidencia proyecto base](evidencia-proyecto-base)**
+* **[Diagramas de secuencia](diagramas-de-secuencia)**
