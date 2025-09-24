@@ -1,4 +1,4 @@
-## Aquí están los objetivos y criterios de éxito:
+## Se presentan los objetivos y criterios de éxito:
 
 * **Solicitud**: Esto comprende la recolección de los antecedentes personales del cliente.
   * _Criterios de éxito_
