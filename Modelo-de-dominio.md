@@ -1,2 +1,4 @@
 ## Se presenta el modelo de dominio.
-<img width="3514" height="2063" alt="Diagrama en blanco" src="https://github.com/user-attachments/assets/eef2f520-0157-4a10-82dc-554188cba798" />
+
+<img width="1387" height="753" alt="MDD" src="https://github.com/user-attachments/assets/a4985a14-6a5e-427b-a8b2-880b8b6256e4" />
+[Se puede acceder de manera más comoda al siguiente PDF](https://github.com/user-attachments/files/22549665/Diagrama.en.blanco.pdf)
