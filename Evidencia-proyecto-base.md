@@ -5,4 +5,4 @@
 
 <img width="1403" height="689" alt="image" src="https://github.com/user-attachments/assets/e7966ac1-4a27-40de-a0d2-2609e0ae2dc3" />
 
-<img width="1914" height="392" alt="image" src="https://github.com/user-attachments/assets/40bf72df-50bb-4798-b079-ea3c45fe0e09" />
+<img width="745" height="282" alt="image" src="https://github.com/user-attachments/assets/1bc3110c-eb14-422e-b99d-544d46672da2" />
