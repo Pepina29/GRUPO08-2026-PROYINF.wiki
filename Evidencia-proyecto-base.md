@@ -1,5 +1,6 @@
 ## Evidencia.
 - La evidencia presentada muestra como fue iniciado con docker, que se conectó con los contenedores y que inicia la pagina.
+- Se puede acceder de manera más cómoda descargando siguiente [PDF](https://github.com/user-attachments/files/22549672/Evidencia.pdf)
 
 <img width="1750" height="600" alt="image" src="https://github.com/user-attachments/assets/c679cc33-0489-4a3f-88c0-ecd7c54dccf2" />
 
