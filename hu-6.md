@@ -1,1 +1,1 @@
-<img width="1583" height="1089" alt="Diagrama Secuencia HU6 MEGA PRO" src="https://github.com/user-attachments/assets/6275acdf-5512-4b4f-bd18-5ddceae3b5ec" />
+<img width="1583" height="1089" alt="Diagrama Secuencia HU6 HIPER MEGA PRO" src="https://github.com/user-attachments/assets/42a7501f-1353-4755-adb9-28c118be2bdb" />
