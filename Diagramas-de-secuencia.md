@@ -6,3 +6,4 @@ Se presentan por separado los diagrama de secuencia para las distintas historias
 * **[Diagrama - HU 3](hu-3)**
 * **[Diagrama - HU 4](hu-4)**
 * **[Diagrama - HU 5](hu-5)**
+* **[Diagrama - HU 6](hu-6)**
