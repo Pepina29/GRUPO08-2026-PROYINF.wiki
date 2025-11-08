@@ -14,8 +14,8 @@
 
   **Ejemplo:**  
   **Usuario:**  
-  rut: 216006003  
-  password: contraseña  
+  - rut: 216006003  
+  - password: contraseña  
 
   **Sistema:**  
   data:  
