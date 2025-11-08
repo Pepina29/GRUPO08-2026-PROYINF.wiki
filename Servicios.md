@@ -25,9 +25,9 @@
   - email_cliente: juan@gmail.com  
 
   **Posibles errores:**  
-  - 'Error al iniciar sesión'  
-  - 'Error en login:'  
-  - 'Error de conexión con el servidor'  
+  - 400: 'Error al iniciar sesión'  
+  - 401: 'Error en login:'  
+  - 500: 'Error de conexión con el servidor'  
 
 ---
 
@@ -60,6 +60,6 @@
   - email_cliente: juan@gmail.com  
 
   **Posibles errores:**  
-  - 'Error al registrarse'  
-  - 'Error en registro:'  
-  - 'Error de conexión con el servidor'
+  - 400: 'Error al registrarse'  
+  - 409: 'Usuario ya existe'  
+  - 500: 'Error de conexión con el servidor'
