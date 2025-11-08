@@ -19,10 +19,10 @@
 
   **Sistema:**  
   data:  
-  rut: 216006003  
-  nombre_cliente: Juan  
-  apellido_cliente: Alvear  
-  email_cliente: juan@gmail.com  
+  - rut: 216006003  
+  - nombre_cliente: Juan  
+  - apellido_cliente: Alvear  
+  - email_cliente: juan@gmail.com  
 
   **Posibles errores:**  
   - 'Error al iniciar sesión'  
@@ -46,18 +46,18 @@
 
   **Ejemplo:**  
   **Usuario:**  
-  rut: 216006003  
-  nombre: Juan  
-  apellido: Alvear  
-  email: juan@gmail.com  
-  password: contraseña  
+  - rut: 216006003  
+  - nombre: Juan  
+  - apellido: Alvear  
+  - email: juan@gmail.com  
+  - password: contraseña  
 
   **Sistema:**  
   data:  
-  rut: 216006003  
-  nombre_cliente: Juan  
-  apellido_cliente: Alvear  
-  email_cliente: juan@gmail.com  
+  - rut: 216006003  
+  - nombre_cliente: Juan  
+  - apellido_cliente: Alvear  
+  - email_cliente: juan@gmail.com  
 
   **Posibles errores:**  
   - 'Error al registrarse'  
