@@ -19,9 +19,10 @@
    Esta funcionalidad permite al usuario poder comparar simulaciones previamente guardadas en su perfil con el requisito de estar 
    registrado en la página.
 
-<img width="1431" height="973" alt="MatrizInsanaDeAsociatividad" src="https://github.com/user-attachments/assets/e8b11ec3-6305-462f-b37c-d8b8e9c8dadc" />
+<img width="1434" height="960" alt="MatrizAsociativaPRO" src="https://github.com/user-attachments/assets/1fad4cfe-2f2f-4e08-88bd-3097ef795c7b" />
 
 # ¿Fue un éxito el proyecto?
+
 
 ## Aspectos Logrados:
    Los aspectos logrados son...
