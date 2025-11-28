@@ -21,4 +21,8 @@
 
 <img width="1431" height="973" alt="MatrizInsanaDeAsociatividad" src="https://github.com/user-attachments/assets/e8b11ec3-6305-462f-b37c-d8b8e9c8dadc" />
 
+# ¿Fue un éxito el proyecto?
+
+## Aspectos Logrados:
+   Los aspectos logrados son...
 
