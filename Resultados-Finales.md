@@ -27,3 +27,6 @@
 ## Aspectos Logrados:
    Los aspectos logrados son...
 
+## Principales Puntos Influyentes:
+
+
