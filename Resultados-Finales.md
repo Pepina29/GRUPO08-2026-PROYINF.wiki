@@ -1,5 +1,20 @@
 # **Aspectos Logrados:**
+  Los aspectos que logramos trabajar en el proyecto fueron los documentados en la siguiente lista:
 
+  - Simulación de Prestamos: Logramos simular exitosamente un préstamo de un cliente, la cual terminamos exitosamente dándole un cierre a esta función
+  - Solicitud de Prestamos: Logramos solicitar los datos del cliente, sin embargo, no está del todo terminada, puesto que nos falta solicitar de forma   
+    correcta el consentimiento del usuario para el acceso de sus datos en la plataforma de DICOM.
+  - Información de Crédito: Logramos exitosamente crear información respecto a nuestro proyecto, manteniéndonos como un lugar seguro y confiable.
+  - Comparación de simulaciones: Pudimos lograr con total éxito comparar simulaciones previas hechas del cliente y comparar números netos, dando a  
+    conocer el beneficio entre pedirlo en distintos plazos o pedir distintos montos en distintas fechas.
+  - Guardado de simulaciones: Pudimos lograr exitosamente guardar las simulaciones previas del usuario previamente registrado para poder beneficiarlo por 
+    ser cliente nuestro.
+  - Evaluación de riesgo: Si bien no está totalmente implementada, se despliega una pantalla de información respecto a esta y se está trabajando en ello.
+  - Doble autentificación mediante 2FA: Es un gran obstáculo para nosotros, poder conectar la API con nuestro proyecto y hacerlo funcionar es una de  
+    nuestras metas a futuro.
+
+El proyecto en su totalidad no está terminado, faltan perfeccionar micro fallos y seguir con el desarrollo de la página web. Como grupo creemos firmemente que los aspectos
+trabajados en este proyecto han sido un rotundo éxito en lo que lleva el transcurso del proyecto.
   
 
 # **Funcionalidades:**
