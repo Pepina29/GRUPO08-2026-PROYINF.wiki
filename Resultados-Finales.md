@@ -54,6 +54,4 @@ trabajados en este proyecto han sido un rotundo éxito en lo que lleva el transc
   exitosamente con los plazos de entrega. Recalcamos sobre todo las herramientas que este ramo nos ha otorgado, siendo estas fundamentales para 
   nuestra próxima vida profesional.
 
-## **Principales Puntos Influyentes:**
-
 
