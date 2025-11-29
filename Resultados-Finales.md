@@ -49,9 +49,6 @@ trabajados en este proyecto han sido un rotundo éxito en lo que lleva el transc
 <img width="1434" height="960" alt="MatrizAsociativaPRO" src="https://github.com/user-attachments/assets/1fad4cfe-2f2f-4e08-88bd-3097ef795c7b" />
 
 # **¿Fue un éxito el proyecto?**
-  En nuestra más sincera opinión, el proyecto fue un rotundo éxito, aprendimos a dividirnos las tareas entre compañeros y a centrarnos en distintas     
-  áreas. Si bien nos faltan cosas hemos aprendido bastante como la opinión del cliente influye en nuestro proyecto y sobre los hitos, hemos cumplido    
-  exitosamente con los plazos de entrega. Recalcamos sobre todo las herramientas que este ramo nos ha otorgado, siendo estas fundamentales para 
-  nuestra próxima vida profesional.
+En nuestra más sincera opinión, el proyecto fue un rotundo éxito. Aprendimos a dividirnos las tareas entre compañeros y a centrarnos en distintas     áreas. Si bien nos faltan cosas, hemos aprendido bastante en como la opinión del cliente influye en nuestro proyecto y, sobre los hitos, hemos cumplido   exitosamente con los plazos de entrega previstos, podiendo mantener un avance constante con tiempos limites. Recalcamos sobre todo las herramientas que este ramo nos ha otorgado, el uso de diagramas para contextualizar mejor una función o un modelo de dominio para mostrar como es el ambiente en el que nos desenvolvemos fueron aspectos que sentimos que son y serán de gran apoyo en nuestras futuras vidas laborales/profesionales.
 
 
