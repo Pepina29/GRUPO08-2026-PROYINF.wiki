@@ -1,3 +1,6 @@
+# Aspectos Logrados:
+  
+
 # Funcionalidades:
 
 ## Registro e Inicio de Sesión:
@@ -22,10 +25,10 @@
 <img width="1434" height="960" alt="MatrizAsociativaPRO" src="https://github.com/user-attachments/assets/1fad4cfe-2f2f-4e08-88bd-3097ef795c7b" />
 
 # ¿Fue un éxito el proyecto?
-
-
-## Aspectos Logrados:
-  Los aspectos logrados son...
+  En nuestra más sincera opinión, el proyecto fue un rotundo éxito, aprendimos a dividirnos las tareas entre compañeros y a centrarnos en distintas     
+  áreas. Si bien nos faltan cosas hemos aprendido bastante como la opinión del cliente influye en nuestro proyecto y sobre los hitos, hemos cumplido    
+  exitosamente con los plazos de entrega. Recalcamos sobre todo las herramientas que este ramo nos ha otorgado, siendo estas fundamentales para 
+  nuestra próxima vida profesional.
 
 ## Principales Puntos Influyentes:
 
