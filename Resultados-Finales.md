@@ -21,8 +21,7 @@
   - **Doble autentificación mediante 2FA:** Es un gran obstáculo para nosotros, poder conectar la API con nuestro proyecto y hacerlo funcionar es una de  
     nuestras metas a futuro.
 
-El proyecto en su totalidad no está terminado, faltan perfeccionar micro fallos y seguir con el desarrollo de la página web. Como grupo creemos firmemente que los aspectos
-trabajados en este proyecto han sido un rotundo éxito en lo que lleva el transcurso del proyecto.
+El proyecto en su totalidad no está terminado, faltan perfeccionar micro fallos y seguir con el desarrollo de la página web. Como grupo creemos firmemente que los aspectos trabajados en este proyecto han sido un rotundo éxito en lo que lleva el transcurso del proyecto.
   
 
 # **Funcionalidades:**
@@ -49,6 +48,9 @@ trabajados en este proyecto han sido un rotundo éxito en lo que lleva el transc
 <img width="1434" height="960" alt="MatrizAsociativaPRO" src="https://github.com/user-attachments/assets/1fad4cfe-2f2f-4e08-88bd-3097ef795c7b" />
 
 # **¿Fue un éxito el proyecto?**
-En nuestra más sincera opinión, el proyecto fue un rotundo éxito. Aprendimos a dividirnos las tareas entre compañeros y a centrarnos en distintas     áreas. Si bien nos faltan cosas, hemos aprendido bastante en como la opinión del cliente influye en nuestro proyecto y, sobre los hitos, hemos cumplido   exitosamente con los plazos de entrega previstos, podiendo mantener un avance constante con tiempos limites. Recalcamos sobre todo las herramientas que este ramo nos ha otorgado, el uso de diagramas para contextualizar mejor una función o un modelo de dominio para mostrar como es el ambiente en el que nos desenvolvemos fueron aspectos que sentimos que son y serán de gran apoyo en nuestras futuras vidas laborales/profesionales.
+El proyecto fue un rotundo éxito. Aprendimos a dividirnos las tareas entre compañeros y a centrarnos en distintas áreas. Si bien nos faltan cosas, hemos aprendido bastante en como la opinión del cliente influye en nuestro proyecto y, sobre los hitos, hemos cumplido exitosamente con los plazos de entrega previstos, pudiendo mantener un avance constante con tiempos limites. Recalcamos sobre todo las herramientas que este ramo nos ha otorgado, el uso de diagramas para contextualizar mejor una función o un modelo de dominio para mostrar como es el ambiente en el que nos desenvolvemos fueron aspectos que sentimos que son y serán de gran apoyo en nuestras futuras vidas laborales/profesionales.
 
+## **Principales influyentes**
+Recalcar la disponibilidad de nuestra ayudante, quien siempre estuvo dispuesta en la entrega de información útil y correcciones a entregas anteriores, personalmente creo que este fue un punto muy importante que influyó directamente en el éxito de este trabajo. La división de trabajo entre integrantes + la división de áreas de trabajos también fueron un influyente para que el proyecto fuera un éxito. 
 
+La principal motivación fue desarrollar una página web a nivel de un estudiante de tercer año y el hecho de tener un líder dentro del grupo para poder coordinarnos bien y distribuirnos equitativamente el trabajo considerando las distintas situaciones académicas fue un punto clave para que todos los integrantes podamos desarrollar esta página web con tiempo y dedicación, centrándonos en las áreas que cada uno manejaba mejor y coordinando exitosamente los tiempos. 
