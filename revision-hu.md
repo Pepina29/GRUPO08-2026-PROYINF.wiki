@@ -3,10 +3,10 @@
 
 Aqui estan los links a las evidencias en orden:
 
-HU01: https://prnt.sc/R7GmDiRC0Gif /n
-HU02: https://prnt.sc/TgDOkM60yd8U /n
-HU03: https://prnt.sc/EPMvUDEJjBD6 /n
-HU04: https://prnt.sc/21VZAzAqvgbV /n 
-HU05: https://prnt.sc/RuSKjTEd_uw2 /n
-HU06: No hay evidencias  /n
-HU07: https://prnt.sc/xAOglEGhMbLN /n
+1. HU01: https://prnt.sc/R7GmDiRC0Gif
+1. HU02: https://prnt.sc/TgDOkM60yd8U
+1. HU03: https://prnt.sc/EPMvUDEJjBD6
+1. HU04: https://prnt.sc/21VZAzAqvgbV 
+1. HU05: https://prnt.sc/RuSKjTEd_uw2
+1. HU06: No hay evidencias
+1. HU07: https://prnt.sc/xAOglEGhMbLN
