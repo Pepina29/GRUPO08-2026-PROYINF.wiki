@@ -1,0 +1,1 @@
+Los Stakeholders están reconocidos y se les pidio su feedback, necesidades y las responsabilidades de cada stakeholder estan definidas
