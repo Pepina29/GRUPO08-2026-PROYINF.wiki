@@ -1,9 +1,9 @@
 Autoevaluación basada en el sistema SEMAT al proyecto previamente trabajado.
 
 * **[Stakeholders](stakeholders)**
-* **[Opportunity](actores-relevantes-y-diagrama-de-contexto)**
+* **[Opportunity](opportunity)**
 * **[Requeriments](requeriments)**
-* **[Software System](Software System)**
+* **[Software System](software system)**
 * **[Team](Team)**
 * **[Work](Work)**
-* **[Way of Working](Way of Working)**
+* **[Way of Working](way of working)**
