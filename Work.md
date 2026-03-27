@@ -1,5 +1,6 @@
 <img width="1446" height="489" alt="workkkkk" src="https://github.com/user-attachments/assets/7225fb94-c98b-40a0-879c-e74ca9a292c7" />
-#Justificación de evaluación:
+
+# Justificación de evaluación:
 
 ## Initiated:
 - El proyecto fue formalmente iniciado con metas y prioridades discutidas directamente con el stakeholder. El resultado esperado, las restricciones, las partes involucradas y la fuente de financiamiento quedaron claros desde el comienzo del semestre.
