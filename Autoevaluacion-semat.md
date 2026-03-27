@@ -2,7 +2,7 @@ La autoevaluación está basada en el sistema SEMAT al proyecto previamente trab
 
 * **[Stakeholders](stakeholders)**
 * **[Opportunity](opportunity)**
-* **[Requeriments](Requeriments)**
+* **[Requeriments](Requirements)**
 * **[Software System](software-system)**
 * **[Team](Team)**
 * **[Work](Work)**
