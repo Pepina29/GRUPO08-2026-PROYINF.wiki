@@ -2,8 +2,17 @@
 
 # Justificación de evaluación:
 
-## Principios Establecidos:
+## Principles Established:
 - Esta etapa ya se encuentra completada, al principio del proyecto de Análisis y Diseño de Software, nuestro equipo acordó los fundamentos básicos de como vamos a operar mediante el cliente y con el apoyo de los ayudantes.
 
-## Base Establecida:
+## Foundation Established:
 - Completamos esta etapa al poseer todo lo necesario para empezar a trabajar de forma real, 
+
+## In Use:
+- 
+
+## In Place:
+- 
+
+## Working Well:
+- 
