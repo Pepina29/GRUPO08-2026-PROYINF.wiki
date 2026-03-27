@@ -9,4 +9,4 @@
 -
 
 ## Usable:
-- 
+- (propuesta vicho) El sistema ya se encuentra en condiciones de ser usado, con sus funcionalidades principales debidamente probadas y con un nivel de rendimiento que resulta aceptable. Además, el sistema está completamente documentado.
