@@ -9,6 +9,6 @@ La autoevaluación está basada en el sistema SEMAT al proyecto previamente trab
 * **[Way of Working](way-of-working)**
 
 Luego de examinar cada una de las tarjetas y el estado en donde nos encontramos, se decidió determinar que las 3 alphas que encontamos más prioritarias son: 
-* Requirements
+* Requirements: Es parte esencial para definir que debe cumplir el proyecto, si es que no están bien definidos o no se cumplen, no se logra la solución a la problematica. 
 * Software System
 * Work
