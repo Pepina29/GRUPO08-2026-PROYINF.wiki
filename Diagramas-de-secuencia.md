@@ -7,3 +7,8 @@ Se presentan por separado los diagrama de secuencia para las distintas historias
 * **[Diagrama - HU 4](hu-4)**
 * **[Diagrama - HU 5](hu-5)**
 * **[Diagrama - HU 6](hu-6)**
+* **[Diagrama - HU 7](hu-7)**
+* **[Diagrama - HU 8](hu-8)**
+* **[Diagrama - HU 9](hu-9)**
+* **[Diagrama - HU 10](hu-10)**
+* **[Diagrama - HU 11](hu-11)**
