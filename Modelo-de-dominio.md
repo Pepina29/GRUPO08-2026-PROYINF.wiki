@@ -1,3 +1,3 @@
 ## Se presenta el modelo de dominio.
-- Se puede acceder de manera más cómoda descargando siguiente [PDF](https://github.com/user-attachments/files/22549672/MDD.pdf)
-<img width="1387" height="753" alt="MDD" src="https://github.com/user-attachments/assets/a4985a14-6a5e-427b-a8b2-880b8b6256e4" />
+- Se puede acceder de manera más cómoda descargando siguiente [PDF](https://github.com/user-attachments/files/26727854/Modelo_de_dominio.pdf)
+<img width="1112" height="739" alt="image" src="https://github.com/user-attachments/assets/8cf085b7-cd86-48aa-8c43-984b17e675ad" />
