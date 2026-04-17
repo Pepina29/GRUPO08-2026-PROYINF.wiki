@@ -11,4 +11,4 @@ Los elementos trabajados son los siguientes:
 * **[Autoevaluación SEMAT](autoevaluacion-semat)**
 * **[Revision Historias de Usuario](revision-hu)**
 * **[Tablero de alcance de produto](Tablero-alcance-de-producto)**
-* **[Planning Poker](planning-poker)
+* **[Planning Poker](planning-poker)**
