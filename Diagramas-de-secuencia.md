@@ -12,3 +12,5 @@ Se presentan por separado los diagrama de secuencia para las distintas historias
 * **[Diagrama - HU 9](hu-9)**
 * **[Diagrama - HU 10](hu-10)**
 * **[Diagrama - HU 11](hu-11)**
+* **[Diagrama - HU 12](hu-12)**
+* **[Diagrama - HU 13](hu-13)**
