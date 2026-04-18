@@ -26,3 +26,14 @@
     * _Criterios de éxito_
       * El pago debe seguir distintas reglas definidas por la institución.
       * El pago debe ser informado al sistema y confirmado al cliente.
+
+* Digitalización:
+   * _Criterios de éxito_
+     * La carga de datos debe subirse de forma digitalizada a través de un escaneo digital para mayor comodidad.
+     * La subida de archivos PDF para evitar papeleo y trámites de forma presencial.
+
+* Automatización:
+   * _Criterios de éxito_
+     * La automatización de información para menor escritura manual del usuario.
+     * La verificación del usuario mediante archivos digitales.
+ 
