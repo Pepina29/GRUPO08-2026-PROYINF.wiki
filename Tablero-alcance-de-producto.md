@@ -1,4 +1,4 @@
-<img width="1700" height="900" alt="image" src="https://github.com/user-attachments/assets/08e5ee96-ef48-4b97-b99a-76ca2a393535" />
+<img width="1500" height="800" alt="image" src="https://github.com/user-attachments/assets/08e5ee96-ef48-4b97-b99a-76ca2a393535" />
 
  Manual data inputs: Monto solicitado de préstamo
  Automatic data inputs: Evaluación de riesgo
