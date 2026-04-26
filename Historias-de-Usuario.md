@@ -1,5 +1,5 @@
 # HU_1: Perfiles previos de Simulación
-**Yo como**: Usuario. 
+**Yo como**: Usuario.   
 **Quiero**: Guardar mi perfil de simulación.
 **Para**: Poder acceder de forma más cómoda y sencilla a mis anteriores simulaciones.
 
