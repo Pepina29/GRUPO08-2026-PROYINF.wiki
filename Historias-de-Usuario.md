@@ -14,6 +14,7 @@ Cuando: El usuario deje vacía una casilla a rellenar.
 Entonces: El sistema mandará una alerta que faltan campos por rellenar y que no se guardará el perfil,
 
 Valor: Gracias a esta función, el usuario previamente registrado, podrá tener guardado las distintas simulaciones hechas, así, realizando distintas simulaciones encontrará la más factible de forma más cómoda, atrayéndolo al uso de nuestro software de prestamos y no de otros.
+
 <img width="1157" height="549" alt="image" src="https://github.com/user-attachments/assets/5e6d41b7-5e51-425c-9ac0-9cee49b40f54" />
 
 # HU_2
