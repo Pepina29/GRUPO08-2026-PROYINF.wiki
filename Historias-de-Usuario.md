@@ -18,24 +18,24 @@ _Criterio de aceptación 2_:
 <img width="1157" height="549" alt="image" src="https://github.com/user-attachments/assets/5e6d41b7-5e51-425c-9ac0-9cee49b40f54" />
 
 # HU_2: Solicitud de Préstamo
-**Yo como**:  Cliente.
-**Quiero**:  Realizar una solicitud de préstamo a la institución financiera.
-**Para**:  Cualquier tipo de inversión a la cual será designado dicho préstamo.
+**Yo como**:  Cliente.  
+**Quiero**:  Realizar una solicitud de préstamo a la institución financiera.  
+**Para**:  Cualquier tipo de inversión a la cual será designado dicho préstamo.  
 
-_Criterio de aceptación 1_:
-**Dado**:  Que el cliente quiere realizar una solicitud de préstamo.
-**Cuando**:   Se realiza el llenado de todos los datos personales necesarios (textuales, imágenes y documentación).
-**Entonces**:  Serán datos candidatos para la validación de las reglas de admisibilidad.
+_Criterio de aceptación 1_:  
+**Dado**:  Que el cliente quiere realizar una solicitud de préstamo.  
+**Cuando**:   Se realiza el llenado de todos los datos personales necesarios (textuales, imágenes y documentación).  
+**Entonces**:  Serán datos candidatos para la validación de las reglas de admisibilidad.  
 
-_Criterio de aceptación 2_:
-**Dado**:  La necesidad de validar los datos candidatos.
-**Cuando**:  Se poseen correctamente los datos candidatos para la validación de reglas de admisibilidad.
+_Criterio de aceptación 2_:  
+**Dado**:  La necesidad de validar los datos candidatos.  
+**Cuando**:  Se poseen correctamente los datos candidatos para la validación de reglas de admisibilidad.  
 **Entonces**:  Deberán cumplir con las reglas de admisibilidad para que seguidamente la solicitud se envíe
-	       y sea registrada en la base de datos para su próxima revisión.	
+	       y sea registrada en la base de datos para su próxima revisión.  	
 
 - **Valor**: Gracias a esta HU se pueden solicitar prestamos a la institución financiera la cual responderá
 	     al cumplir correctamente con los datos personales requeridos y que cumplan con las reglas de
-	     admisibilidad.
+	     admisibilidad.  
 
 <img width="1121" height="698" alt="image" src="https://github.com/user-attachments/assets/395c84be-f2ce-4c96-b86b-e2da4568ba51" />
 
