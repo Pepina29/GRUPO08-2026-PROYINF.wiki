@@ -1,4 +1,4 @@
-# Intro 
+# Introducción
 
 La autoevaluación está basada en el sistema SEMAT al proyecto previamente trabajado, divido respectivamente en las áreas del SEMAT:
 
