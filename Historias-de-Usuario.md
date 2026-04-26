@@ -1,7 +1,7 @@
 # HU_1: Perfiles previos de Simulación
 **Yo como**: Usuario.
 **Quiero**: Guardar mi perfil de simulación.
-**Para**: Poder acceder de forma más cómoda y sencilla a mis anteriores simulaciones..
+**Para**: Poder acceder de forma más cómoda y sencilla a mis anteriores simulaciones.
 
 _Criterio de aceptación 1_: 
 **Dado**:  Que un usuario quiera guardar su simulación.
