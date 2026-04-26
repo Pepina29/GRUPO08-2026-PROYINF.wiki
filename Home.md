@@ -8,7 +8,7 @@ Los elementos trabajados son los siguientes:
 * **[Historias de Usuario](historias-de-usuario)**
 * **[Servicios](servicios)**
 * **[Resultados Finales 2025-02](resultados-finales)**
-* **[Autoevaluación SEMAT](autoevaluacion-semat)**
+* **[Autoevaluación SEMAT](autoevaluación-semat)**
 * **[Revision Historias de Usuario](revision-hu)**
 * **[Tablero de alcance de produto](Tablero-alcance-de-producto)**
 * **[Planning Poker - Story Points](Planning-poker-‐-Story-points)**
