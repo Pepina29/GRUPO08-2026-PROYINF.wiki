@@ -65,7 +65,61 @@ También se definen las restricciones tanto económicas como  de tecnología.
 - Se tiene una solución testeable que puede ser modificada si es necesario, pero aún no cumple con alguno de los requisitos. Se debe desarrollar el cálculo del scoring y la autentificación mediante 2FA.
 
 # **Software System**
+<img width="1010" height="463" alt="image" src="https://github.com/user-attachments/assets/c2d02e9b-ec1e-4724-bacb-9ff9e46ee3b2" />
+
+#### Justificación de evaluación:
+
+#### Architecture Selected:
+- El equipo decide la arquitectura del proyecto y se establece que la plataforma será utilizada solo a través de computador. Además se ocupará el entorno de ejecución node js.
+
+#### Demonstrable:
+- Se demostraron y aceptaron las características clave del sistema, además el software fue ejecutado para medir su rendimiento en configuraciones de hardware críticas, evidenciando una correcta integración de sus interfaces esenciales con el entorno operativo.
+
+#### Usable:
+- El sistema ya se encuentra en condiciones de ser usado, con sus funcionalidades principales debidamente probadas y con un nivel de rendimiento que resulta aceptable, además el sistema está completamente documentado y el valor que aporta ya esta establecido. Sin embargo se debe calcular de manera correcta el scoring por lo que aún no esta completa.
+
 # **Team**
+<img width="667" height="817" alt="image" src="https://github.com/user-attachments/assets/47786271-a74c-430c-a6c0-da9c7b81a61e" />
+
+#### Justificaciones:
+
+#### Seeded:
+El equipo se encuentra en este estado con certeza. Si bien existe un grupo de personas trabajando en el proyecto, aún falta seleccionar el modelo de trabajo a seguir y definir los mecanismos concretos que el equipo utilizará para operar y colaborar de forma efectiva.
+
 # **Work**
+<img width="1446" height="489" alt="workkkkk" src="https://github.com/user-attachments/assets/7225fb94-c98b-40a0-879c-e74ca9a292c7" />
+
+#### Justificación de evaluación:
+
+#### Initiated:
+- El proyecto fue formalmente iniciado con metas y prioridades discutidas directamente con el stakeholder. El resultado esperado, las restricciones, las partes involucradas y la fuente de financiamiento quedaron claros desde el comienzo del semestre.
+
+#### Prepared:
+- El equipo definió el alcance del esfuerzo: se estimaron costos y duración, se acordó la metodología de trabajo, y se establecieron los criterios de aceptación. Se cuenta con un plan y con los recursos necesarios para ejecutar.
+
+#### Started:
+- El proyecto tuvo inicio formal el semestre pasado. Todo el progreso fue documentado, el avance se ha monitoreado y las tareas han ido progresando de forma gradual. La definición de "hecho" fue acordada por el equipo para guiar el trabajo.
+
+#### Under Control:
+- Si bien se han completado tareas y los compromisos se han cumplido de forma consistente, el equipo aún no cuenta con un plan detallado para las tareas pendientes, no se han repriorizado aspectos del trabajo, y no se tiene certeza del punto de avance actual. Los criterios de control activo (riesgos, retrabajo, estimaciones, progreso medido) aún no están en operación plena.
+
 # **Way of Working**
+<img width="1152" height="923" alt="image" src="https://github.com/user-attachments/assets/c9ac0f5d-ed77-4dab-9766-87e0164b38a0" />
+
+#### Justificación de evaluación:
+
+#### Principles Established:
+- Esta etapa ya se encuentra completada, al principio del proyecto de Análisis y Diseño de Software, nuestro equipo acordó los fundamentos básicos de como vamos a operar mediante el cliente y con el apoyo de los ayudantes.
+
+#### Foundation Established:
+- Completamos esta etapa al poseer todo lo necesario para empezar a trabajar de forma real, se acordó trabajar con docker y react, sin brechas presentes, todos los miembros comprendieron como usar las herramientas acordadas y el proceso que conlleva usarlas, siendo estas integradas operadas de manera íntegra.
+
+#### In Use:
+- El equipo ya utiliza herramientas como docker que respaldan la colaboración y cuentan con el apoyo general, además estas formas de trabajo se inspeccionan regularmente y se adaptan al contexto del proyecto mediante mecanismos de retroalimentación activos, teniendo comunicación entre el equipo sobre que cambios se han realizado. 
+
+#### In Place:
+- Las prácticas y herramientas de trabajo son plenamente accesibles y utilizadas por todos los miembros del equipo, quienes además participan de manera conjunta en su constante inspección y adaptación.
+
+#### Working Well:
+- Nuestro equipo completó esta etapa porque ya se han interiorizado por completo las prácticas y herramientas definidas en los estados anteriores, se aplicaron de manera natural y sin ningún tipo de interrumpimiento durante el transcurso restante, se pudo lograr un ritmo de trabajo constante y de mejora continua de este mismo gracias a la siempre presente ayuda y soporte por parte de los ayudantes del curso.  
 
