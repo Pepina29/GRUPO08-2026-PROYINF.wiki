@@ -232,7 +232,7 @@ _Criterio de aceptación 4:_
 **Cuando**: Solicite una nueva sugerencia.  
 **Entonces**: El sistema permite poner el monto de dinero que necesite pedir y dar una nueva sugerencia con la mejor opción de cuotas a pagar para esa cantidad de dinero.  
 
-**Valor**: El valor que entrega esta historia de usuario es la facilidad de poder pedir un préstamo con cuotas cómodas para el cliente de forma rápida y realista.  
+- **Valor**: El valor que entrega esta historia de usuario es la facilidad de poder pedir un préstamo con cuotas cómodas para el cliente de forma rápida y realista.  
 
 <img width="689" height="658" alt="image" src="https://github.com/user-attachments/assets/b4d66442-78d8-471b-a5cf-34ce5d1b4321" />
 
@@ -251,7 +251,7 @@ _Criterio de aceptación 2:_
 **Cuando**: Ingrese mi PIN de 4 dígitos de forma errónea.  
 **Entonces**: El sistema retornará una advertencia de PIN erróneo.  
 
-**Valor**: Con esta historia de usuario, brindamos una mayor seguridad a todos los procesos que contienen información personal y financiera requerida para poder llevar a cabo la solicitud.  
+- **Valor**: Con esta historia de usuario, brindamos una mayor seguridad a todos los procesos que contienen información personal y financiera requerida para poder llevar a cabo la solicitud.  
 
 <img width="1015" height="873" alt="image" src="https://github.com/user-attachments/assets/0bfb0f1e-86c7-40ac-ac62-229d47184bc2" />
 
@@ -270,7 +270,7 @@ _Criterio de aceptación 2:_
 **Cuando**: Se ejecute de forma incorrecta.  
 **Entonces**: El sistema no añadirá la solicitud en el perfil del usuario  
 
-**Valor**: Gracias a esta nueva función, le daremos información extra al usuario para repetir un préstamo solicitado en el pasado, mayor comodidad sobre sus elecciones.  
+- **Valor**: Gracias a esta nueva función, le daremos información extra al usuario para repetir un préstamo solicitado en el pasado, mayor comodidad sobre sus elecciones.  
 
 <img width="1180" height="969" alt="image" src="https://github.com/user-attachments/assets/bfb29ce4-95af-4a41-b00e-0918171331cf" />
 
