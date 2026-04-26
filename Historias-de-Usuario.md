@@ -40,19 +40,19 @@ _Criterio de aceptación 2_:
 <img width="1121" height="698" alt="image" src="https://github.com/user-attachments/assets/395c84be-f2ce-4c96-b86b-e2da4568ba51" />
 
 # HU_3: Información de Crédito
-**Yo como**: Usuario interesado en sacar un crédito.
-**Quiero**:  Saber más información sobre los créditos de consumo.
-**Para**: Solicitar un crédito de manera informada y con la documentación correcta.
+**Yo como**: Usuario interesado en sacar un crédito.  
+**Quiero**:  Saber más información sobre los créditos de consumo.  
+**Para**: Solicitar un crédito de manera informada y con la documentación correcta.  
 
-_Criterio de aceptación 1_: 
-**Dado**: Un usuario que quiere saber más información.
-**Cuando**: Se dirige a la sección de información.
-**Entonces**:  El sistema despliega toda la información general de los créditos de consumo.
+_Criterio de aceptación 1_:  
+**Dado**: Un usuario que quiere saber más información.  
+**Cuando**: Se dirige a la sección de información.  
+**Entonces**:  El sistema despliega toda la información general de los créditos de consumo.  
 
-_Criterio de aceptación 2_: 
-**Dado**: Un usuario que tiene preguntas sobre los créditos.
-**Cuando**: Se dirige a la sección de preguntas frecuentes.
-**Entonces**:  El sistema despliega las preguntas más comunes de los usuarios. 
+_Criterio de aceptación 2_:  
+**Dado**: Un usuario que tiene preguntas sobre los créditos.  
+**Cuando**: Se dirige a la sección de preguntas frecuentes.  
+**Entonces**:  El sistema despliega las preguntas más comunes de los usuarios.   
 
 - **Valor**: Con la ayuda de esta sección, el usuario tendrá más confianza en el proceso de postular a créditos, además de que lo hará de manera informada.
 
