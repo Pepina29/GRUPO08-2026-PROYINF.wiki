@@ -84,7 +84,7 @@ También se definen las restricciones tanto económicas como  de tecnología.
 #### Justificaciones:
 
 #### Seeded:
-El equipo se encuentra en este estado con certeza. Si bien existe un grupo de personas trabajando en el proyecto, aún falta seleccionar el modelo de trabajo a seguir y definir los mecanismos concretos que el equipo utilizará para operar y colaborar de forma efectiva.
+- El equipo se encuentra en este estado con certeza. Si bien existe un grupo de personas trabajando en el proyecto, aún falta seleccionar el modelo de trabajo a seguir y definir los mecanismos concretos que el equipo utilizará para operar y colaborar de forma efectiva.
 
 # **Work**
 <img width="1446" height="489" alt="workkkkk" src="https://github.com/user-attachments/assets/7225fb94-c98b-40a0-879c-e74ca9a292c7" />
