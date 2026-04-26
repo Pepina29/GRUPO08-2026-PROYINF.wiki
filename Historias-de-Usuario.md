@@ -1,4 +1,4 @@
-# HU_1
+# HU_1: Perfiles previos de Simulación
 Yo como: Usuario.
 Quiero: Guardar mi perfil de simulación.
 Para: Poder acceder de forma más cómoda y sencilla a mis anteriores simulaciones..
@@ -17,7 +17,7 @@ Valor: Gracias a esta función, el usuario previamente registrado, podrá tener 
 
 <img width="1157" height="549" alt="image" src="https://github.com/user-attachments/assets/5e6d41b7-5e51-425c-9ac0-9cee49b40f54" />
 
-# HU_2
+# HU_2: Solicitud de Préstamo
 Yo como: Cliente.
 Quiero: Realizar una solicitud de préstamo a la institución financiera.
 Para: Cualquier tipo de inversión a la cual será designado dicho préstamo.
@@ -39,7 +39,7 @@ admisibilidad.
 
 <img width="1121" height="698" alt="image" src="https://github.com/user-attachments/assets/395c84be-f2ce-4c96-b86b-e2da4568ba51" />
 
-# HU_3
+# HU_3: Información de Crédito
 Yo como: Usuario interesado en sacar un crédito.
 Quiero: Saber más información sobre los créditos de consumo.
 Para: Solicitar un crédito de manera informada y con la documentación correcta.
@@ -58,9 +58,9 @@ Valor: Con la ayuda de esta sección, el usuario tendrá más confianza en el pr
 
 <img width="1345" height="760" alt="image" src="https://github.com/user-attachments/assets/cfc76ff4-fae7-40c9-b897-4691ba199659" />
 
-# HU_4
+# HU_4: Simulación de Préstamos
 Yo como: Usuario .
-Quiero: Simular un prestamo.
+Quiero: Simular un préstamo.
 Para: conocer todas las características del prestamos que se esta ofreciendo,
 
 Criterio de aceptación 1:
@@ -77,7 +77,7 @@ Valor: Gracias a esta función el usuario es capaz de evaluar alternativas de pr
 
 <img width="1528" height="696" alt="image" src="https://github.com/user-attachments/assets/4884c619-c948-40ca-951a-a2a50a6994b7" />
 
-# HU_5
+# HU_5: Comparación de Simulaciones de Préstamo
 Yo como: Usuario.
 Quiero: Comparar simulaciones que he realizado previamente.
 Para: Sacar conclusiones sobre cual préstamo es mas conveniente.
@@ -99,7 +99,7 @@ necesidades y conveniencias.
 
 <img width="1563" height="1059" alt="image" src="https://github.com/user-attachments/assets/367d8fe7-6d06-4867-8153-993991af6afb" />
 
-# HU_6
+# HU_6: Autentificación de Usuario mediante 2FA
 Yo como: Usuario .
 Quiero: Autentificar mi identidad mediante el uso de autentificación de dos factores (2FA).
 Para: Poder iniciar sesión correctamente en el sitio web cumpliendo el requisito de documentación.
@@ -120,7 +120,7 @@ contraseña.
 
 <img width="1583" height="1089" alt="image" src="https://github.com/user-attachments/assets/8b18dc15-91e7-4220-adc2-36a046ce1e64" />
 
-# HU_7
+# HU_7: Evaluación de Riesgo
 Yo como: Usuario.
 Quiero: Verificar mi estado como solicitante.
 Para: Poder empezar la firma de documentos
@@ -149,7 +149,7 @@ Valor: El valor que entrega esta historia de usuario es la flexibilidad y capaci
 
 <img width="1170" height="986" alt="image" src="https://github.com/user-attachments/assets/57def185-df7f-4d60-9e52-55cbbaabf45f" />
 
-# HU_8
+# HU_8: Ingreso manual de datos al Perfil
 Yo como: Usuario .
 Quiero: Ingresar manualmente mi información financiera y datos personales a mi perfil.
 Para: Completar mi perfil de cliente y postular a un préstamo de consumo en caso de no utilizar la captura digital.
@@ -168,7 +168,7 @@ Valor: Asegura la continuidad del proceso de negocio, permitiendo que el usuario
 
 <img width="1381" height="1050" alt="image" src="https://github.com/user-attachments/assets/450dbdbd-9e4f-4762-b37e-4f07fed7c859" />
 
-# HU_9
+# HU_9: Carga de Documentos Personales
 Yo como: Usuario .
 Quiero: Adjuntar mis documentos de como la cédula de Identidad, liquidaciones de sueldo y certificados al sistema.
 Para: Entregar la evidencia necesaria que permita validar mi información financiera y proceder con el prestamo.
@@ -187,7 +187,7 @@ Valor: Esta historia de usuario permite que la institución financiera cuente co
 
 <img width="765" height="790" alt="image" src="https://github.com/user-attachments/assets/44a39168-5dc2-4f35-a597-a8382f125e1b" />
 
-# HU_10
+# HU_10: Avisos de Cobranza
 Yo como: Usuario .
 Quiero: Recibir notificaciones sobre el vencimiento de mis cuotas por correo electrónico o celular.
 Para: Estar informado sobre mis compromisos de pago y evitar atrasarme en mis deudas.
@@ -206,7 +206,7 @@ Valor: Esta historia de usuario automatiza la comunicación con el cliente, mejo
 
 <img width="1203" height="929" alt="image" src="https://github.com/user-attachments/assets/7c550880-ff9d-4e9b-bf60-c75a61eee034" />
 
-# HU_11
+# HU_11: Sugerencias de Préstamo a partir de los Datos Financieros
 Yo como: Usuario.
 Quiero: Obtener una sugerencia de préstamo.
 Para: Poder obtener el mejor préstamo posible.
@@ -235,7 +235,7 @@ Valor: El valor que entrega esta historia de usuario es la facilidad de poder pe
 
 <img width="689" height="658" alt="image" src="https://github.com/user-attachments/assets/b4d66442-78d8-471b-a5cf-34ce5d1b4321" />
 
-# HU_12
+# HU_12: Firma Digital 
 Yo como: Usuario.
 Quiero: Firmar documentos digitales
 Para: Validar los documentos solicitados en la solicitud de un préstamo.
@@ -254,7 +254,7 @@ Valor: Con esta historia de usuario, brindamos una mayor seguridad a todos los p
 
 <img width="1015" height="873" alt="image" src="https://github.com/user-attachments/assets/0bfb0f1e-86c7-40ac-ac62-229d47184bc2" />
 
-# HU_13
+# HU_13: Historial de Créditos
 Yo como: Usuario.
 Quiero: Ver mi historial crediticio.
 Para: Conocer pasadas peticiones y tener un recuento económico.
