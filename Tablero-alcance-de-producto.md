@@ -6,5 +6,4 @@
 * Se puede acceder de manera más cómoda descargando el siguiente pdf 
 [Tablero alcance de producto.pdf](https://github.com/user-attachments/files/26845453/Tablero.alcance.de.producto.pdf)
 
-* También se puede acceder al link del tablero: https://tablero-digital.dcc.uchile.cl/invite/board/152/e08a045cc5a19f31
-
+* También se puede acceder al link del [tablero](https://tablero-digital.dcc.uchile.cl/invite/board/152/e08a045cc5a19f31) 
