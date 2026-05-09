@@ -6,3 +6,5 @@
 - Tener un front donde se pueda ingresar el código autenticador (PIN) por primera vez para convertirlo en PIN personal.
 - Poder recuperar desde el front el PIN y guardarlo en el modelo.
 - Implementar el uso del autenticador de PIN donde sea necesario corroborando con el modelo si el PIN ingresado es correcto.
+
+# Pruebas Unitarias
