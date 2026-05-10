@@ -21,9 +21,9 @@ Todas estas tareas se realizaron en orden de arriba hacia abajo, concluyendo con
 
 Para las siguientes pruebas unitarias consideraremos las siguientes dos historias de usuario para los endpoints funcionalmente activos:
 
-- **HU_9:** Carga de documentos personales.
+- **HU_9 - P01:** Carga de documentos personales.
 
-- **HU_12:** Firma Digital.
+- **HU_12 - P38:** Firma Digital.
 
 Con estas dos historias de usuario se desglosarán los siguientes casos de prueba:
 
