@@ -31,12 +31,12 @@ Con estas dos historias de usuario se desglosarán los siguientes casos de prueb
 
    - **1) Caso de éxito:** Enviar el ID del documento y el PIN correcto (4 dígitos). Esperamos un código 200 (OK).
 
-   - **2) Caso de error (excepcional):** Enviar el ID del documento y un PIN incorrecto. Esperamos que el sistema retorne un error (probablemente un 400 o 401) con la advertencia de PIN erróneo.
+   - **2) Caso de error:** Enviar el ID del documento y un PIN incorrecto. Esperamos que el sistema retorne un error (probablemente un 400 o 401) con la advertencia de PIN erróneo.
 
 - Casos 3 y 4, pertenecientes a la historia de usuario HU_12: 
 
    - **3) Caso de éxito:** Enviar el formulario con todos los documentos obligatorios (Cédula, liquidaciones). Esperamos un 200 o 201.
 
-   - **4) Caso de error (excepcional):** Intentar enviar la solicitud omitiendo un documento crítico (ej. sin la cédula). Esperamos un rechazo (código 400) indicando qué documento falta.
+   - **4) Caso de error:** Intentar enviar la solicitud omitiendo un documento crítico (ej. sin la cédula). Esperamos un rechazo (código 400) indicando qué documento falta.
 
 ## Resultados de las pruebas
