@@ -37,4 +37,4 @@ Con estas dos historias de usuario se desglosarán los siguientes casos de prueb
 
    - Caso 4: 
 
-
+## Resultados de las pruebas
