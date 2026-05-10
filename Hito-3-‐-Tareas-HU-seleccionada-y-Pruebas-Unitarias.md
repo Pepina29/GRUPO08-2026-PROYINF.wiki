@@ -8,3 +8,7 @@
 - Implementar el uso del autenticador de PIN donde sea necesario corroborando con el modelo si el PIN ingresado es correcto.
 
 # Pruebas Unitarias
+
+Para las siguientes pruebas unitarias consideraremos las historias de usuario para los endpoints funcionalmente activos:
+- HU_9: Carga de documentos personales.
+- HU_12: Firma Digital.
