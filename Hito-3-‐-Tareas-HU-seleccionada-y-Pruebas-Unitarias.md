@@ -19,7 +19,7 @@ Todas estas tareas se realizaron en orden de arriba hacia abajo, concluyendo con
 
 # Pruebas Unitarias
 
-Para las siguientes pruebas unitarias consideraremos las historias de usuario para los endpoints funcionalmente activos:
+Para las siguientes pruebas unitarias consideraremos las siguientes dos historias de usuario para los endpoints funcionalmente activos:
 
 - **HU_9:** Carga de documentos personales.
 
