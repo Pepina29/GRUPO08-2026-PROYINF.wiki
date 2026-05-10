@@ -17,6 +17,7 @@ Con estas dos historias de usuario se desglosarán los siguientes casos de prueb
 - Casos 1 y 2, pertenecientes a la historia de usuario HU_9:
    - Caso 1:
    - Caso 2:
+
 - Casos 3 y 4, pertenecientes a la historia de usuario HU_12: 
    - Caso 3:
    - Caso 4: 
