@@ -14,7 +14,11 @@ Para las siguientes pruebas unitarias consideraremos las historias de usuario pa
 - HU_12: Firma Digital.
 
 Con estas dos historias de usuario se desglosarán los siguientes casos de prueba:
-- Caso 1, perteneciente a HU_9:
-- Caso 2, perteneciente a HU_9:
-- Caso 3, perteneciente a HU_12:
-- Caso 4, perteneciente a HU_12:
+- Casos 1 y 2, pertenecientes a la historia de usuario HU_9:
+   - Caso 1:
+   - Caso 2:
+- Casos 3 y 4, pertenecientes a la historia de usuario HU_12: 
+   - Caso 3:
+   - Caso 4: 
+
+
