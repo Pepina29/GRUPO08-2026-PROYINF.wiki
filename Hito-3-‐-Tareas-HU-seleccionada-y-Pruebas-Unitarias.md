@@ -15,6 +15,8 @@ Se expresará a continuación el desglose de tareas que fue utilizado para la im
 
 - Implementar el uso del autenticador de PIN donde sea necesario corroborando con el modelo si el PIN ingresado es correcto.
 
+Todas estas tareas se realizaron en orden de arriba hacia abajo, concluyendo con la historia de usuario terminada y lista para operar.
+
 # Pruebas Unitarias
 
 Para las siguientes pruebas unitarias consideraremos las historias de usuario para los endpoints funcionalmente activos:
