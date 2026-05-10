@@ -40,3 +40,4 @@ Con estas dos historias de usuario se desglosarán los siguientes casos de prueb
    - **4) Caso de error:** Intentar enviar la solicitud omitiendo un documento crítico (ej. sin la cédula). Esperamos un rechazo (código 400) indicando qué documento falta.
 
 ## Resultados de las pruebas
+A continuación se demostrarán los resultados de los casos de prueba 
