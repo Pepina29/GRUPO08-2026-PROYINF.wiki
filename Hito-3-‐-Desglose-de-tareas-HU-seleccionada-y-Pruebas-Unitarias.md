@@ -41,3 +41,4 @@ Con estas dos historias de usuario se desglosarán los siguientes casos de prueb
 
 ## Resultados de las pruebas
 A continuación se demostrarán los resultados de los casos de prueba 
+<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/cc3191e4-a1ef-4f52-8dc5-098e4a763f61" />
