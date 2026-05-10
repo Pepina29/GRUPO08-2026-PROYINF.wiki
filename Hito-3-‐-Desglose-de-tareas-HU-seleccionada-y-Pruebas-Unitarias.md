@@ -29,15 +29,15 @@ Con estas dos historias de usuario se desglosarán los siguientes casos de prueb
 
 - Casos 1 y 2, pertenecientes a la historia de usuario HU_9:
 
-   - **1) Caso de éxito:** Enviar el ID del documento y el PIN correcto (4 dígitos). Esperamos un código 200 (OK).
+   - **1) Caso de éxito (Clase de equivalencia válida):** Enviar el formulario con todos los documentos obligatorios requeridos, esperamos un código 200 (OK).
 
-   - **2) Caso de error:** Enviar el ID del documento y un PIN incorrecto. Esperamos que el sistema retorne un error (probablemente un 400 o 401) con la advertencia de PIN erróneo.
+   - **2) Caso de error (Clase de equivalencia inválida):** Intentar enviar la solicitud omitiendo un documento crítico, como por ejemplo no enviar la imagen trasera del carnet, esperamos que el sistema rechace la petición retornando un error.
 
 - Casos 3 y 4, pertenecientes a la historia de usuario HU_12: 
 
-   - **3) Caso de éxito:** Enviar el formulario con todos los documentos obligatorios (Cédula, liquidaciones). Esperamos un 200 o 201.
+   - **3) Caso de éxito (Valor frontera válido):** Enviar el RUT del usuario y el PIN con la longitud y formato exacto requerido (6 numeros), esperamos que el sistema lo valide y retorne un código 200 (OK) con la confirmación.
 
-   - **4) Caso de error:** Intentar enviar la solicitud omitiendo un documento crítico (ej. sin la cédula). Esperamos un rechazo (código 400) indicando qué documento falta.
+   - **4) Caso de error (Valor frontera inválido):** Enviar el RUT y un PIN con una longitud insuficiente, por ejemplo 5 numeros en lugar de 6, esperamos que el sistema lo intercepte antes de consultar la base de datos y retorne un error de validación (código 400 Bad Request) indicando que el código debe tener exactamente 6 numeros.
 
 ## Resultados de las pruebas
 A continuación se demostrarán los resultados de los casos de prueba 
