@@ -1,4 +1,6 @@
 # Tareas para la implementación de la HU_12: Firma Digital
+Se expresará a continuación el desglose de tareas que fue utilizado para la implementación de la HU_12:
+
 - Agregar a la base de datos una columna para la autentificación de PIN.
 
 - El modelo tiene que poder:
