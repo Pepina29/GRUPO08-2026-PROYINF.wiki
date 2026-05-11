@@ -1,4 +1,7 @@
-# Desglose de tareas para la implementación de la HU_12: Firma Digital
+# HU Seleccionada para el desarrollo e implementación:
+Utilizando la técnica de Planning Poker de la entrega pasada y conversando sobre cual se debería de implementar, se llegó a la conclusión que la HU a desarrollar para este hito es la HU_12 - P38: Firma digital.
+
+# Desglose de tareas para la implementación de la HU_12 - P38: Firma Digital
 Se expresará a continuación el desglose de tareas que fue utilizado para la implementación de la HU_12:
 
 - Agregar a la base de datos una columna para la autentificación de PIN.
