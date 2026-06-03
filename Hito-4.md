@@ -1,6 +1,6 @@
 # Evaluación de Arquitectura
 
-## Concerns
+## Identificación de los 3 Concerns
 **1. Protección de datos:**
 La plataforma debe proporcionar seguridad a los datos sensibles del cliente, como lo son los documentos de identidad, 
 liquidaciones de sueldo, cotizaciones en AFP, etc. Por esto se necesita que se encripten los datos del usuario, que se
