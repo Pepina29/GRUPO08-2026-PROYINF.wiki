@@ -33,3 +33,6 @@ esté firmado pero no aparezca en el historial.
 Posibles HUs a modificar:
 - Avisos de cobranza
 - Historial de créditos
+
+# Iteración de HU's
+a
