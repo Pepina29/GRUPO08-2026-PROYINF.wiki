@@ -36,5 +36,7 @@ Posibles HUs a modificar:
 - Avisos de cobranza
 - Historial de créditos
 
+## Análisis de abordamiento de requisitos derivados de los Concerns
+
 # Iteración de HU's
 a
