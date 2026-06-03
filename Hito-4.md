@@ -38,5 +38,7 @@ Posibles HUs a modificar:
 
 ## Análisis de abordamiento de requisitos derivados de los Concerns
 
+## Identificación de *trade-off's* 
+
 # Iteración de HU's
 a
