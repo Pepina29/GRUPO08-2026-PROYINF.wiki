@@ -64,7 +64,7 @@ y el riesgo técnico sería que como nuestro backend es una aplicación de un so
 
 # Iteración de HU's
 
-- **HU:** Carga de documentos personales.
+### **HU:** Carga de documentos personales.
 - **Decisión:** Mantener.
 - **Rationale:** Si bien el análisis del Concern 1 (Protección de datos) identifica que los documentos deberían encriptarse antes de almacenarse, esta mejora representa un requisito técnico a abordar en una iteración futura. La HU cumple con su funcionalidad base definida originalmente y no presenta defectos críticos en las pruebas del Hito 3 que obliguen a reformularla. La encriptación de los datos personales se registra como una implementación pendiente, pero no crítica por ahora.
 
