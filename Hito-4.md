@@ -63,4 +63,6 @@ y el riesgo técnico sería que como nuestro backend es una aplicación de un so
 
 
 # Iteración de HU's
-a
+
+## Mantenimiento o Cambio de HU's previamente mencionadas
+
