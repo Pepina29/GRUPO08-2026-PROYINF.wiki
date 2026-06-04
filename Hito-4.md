@@ -49,17 +49,17 @@ Posibles HUs a modificar:
 ## Identificación de *trade-off's* 
 
 - **Concern 1**
-	- Trade Off: seguridad vs usabilidad y desempeño, ya que al priorizar la Seguridad en el software para evitar vulneraciones se engorrosa el uso de este osea la Usabilidad, además de sacrificar desempeño al agregar tareas de encriptación y desencriptación de datos.
-	- Riesgos Asociados: el riesgo de negocio de que la carga de documentos y la evaluación de riesgo sea tan engorroso que los clientes dejen de solicitar el crédito por esto,
+	- **Trade Off:** seguridad vs usabilidad y desempeño, ya que al priorizar la Seguridad en el software para evitar vulneraciones se engorrosa el uso de este osea la Usabilidad, además de sacrificar desempeño al agregar tareas de encriptación y desencriptación de datos.
+	- **Riesgos Asociados:** el riesgo de negocio de que la carga de documentos y la evaluación de riesgo sea tan engorroso que los clientes dejen de solicitar el crédito por esto,
 y el riesgo técnico sería que como nuestro backend es una aplicación de un solo hilo  el loop de este se puede bloquear en algoritmos de encriptación y hashing pesados, provocando un congelamiento temporal de este sistema.
 
 - **Concern 2**
-  - Trade Off: usabilidad y simplicidad vs seguridad e inoperabilidad, al volver a usar el componente login/auth para un fin legal, esto para hacer el sistema más fácil y rápido de programar pero sacrifica la seguridad legal.
-  - Riesgos Asociados: Alto riesgo de negocio y cumplimiento, donde el código de autenticación que guardamos en la base de datos no puede ser vinculable de forma legal como una “firma”, si el cliente desconoce la deuda el banco no va a poder probar realmente que esa persona firmó.
+  - **Trade Off:** usabilidad y simplicidad vs seguridad e inoperabilidad, al volver a usar el componente login/auth para un fin legal, esto para hacer el sistema más fácil y rápido de programar pero sacrifica la seguridad legal.
+  - **Riesgos Asociados:** Alto riesgo de negocio y cumplimiento, donde el código de autenticación que guardamos en la base de datos no puede ser vinculable de forma legal como una “firma”, si el cliente desconoce la deuda el banco no va a poder probar realmente que esa persona firmó.
 
 - **Concern 3**
-	- Trade Off: consistencia de datos y simplicidad vs modificabilidad.
-	- Riesgos Asociados: al guardar todo el historial de créditos, avisos de cobranza y demás en la misma base de datos donde estan las imagenes y documentos de los usuarios se agrava el punto único de falla, donde si la base de datos se satura o cae por una consulta pesada al historial, también se cae las simulaciones, el login y la carga de documentos.
+	- **Trade Off:** consistencia de datos y simplicidad vs modificabilidad.
+	- **Riesgos Asociados:** al guardar todo el historial de créditos, avisos de cobranza y demás en la misma base de datos donde estan las imagenes y documentos de los usuarios se agrava el punto único de falla, donde si la base de datos se satura o cae por una consulta pesada al historial, también se cae las simulaciones, el login y la carga de documentos.
 
 
 # Iteración de HU's
