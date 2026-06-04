@@ -54,6 +54,7 @@ Posibles HUs a modificar:
 y el riesgo técnico sería que como nuestro backend es una aplicación de un solo hilo  el loop de este se puede bloquear en algoritmos de encriptación y hashing pesados, provocando un congelamiento temporal de este sistema.
 
 - **Concern 2**
+
         - Trade Off: usabilidad y simplicidad vs seguridad e inoperabilidad, al volver a usar el componente login/auth para un fin legal, esto para hacer el sistema más fácil y rápido de programar pero sacrifica la seguridad legal.
         - Riesgos Asociados: Alto riesgo de negocio y cumplimiento, donde el código de autenticación que guardamos en la base de datos no puede ser vinculable de forma legal como una “firma”, si el cliente desconoce la deuda el banco no va a poder probar realmente que esa persona firmó.
 
