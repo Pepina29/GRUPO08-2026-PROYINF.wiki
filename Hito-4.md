@@ -80,3 +80,5 @@ y el riesgo técnico sería que como nuestro backend es una aplicación de un so
 - **Decisión:** Mantener.
 - **Rationale:** Esta HU también responde al Concern 3. Actualmente registra simulaciones ejecutadas correctamente en el perfil del usuario, cumpliendo su funcionalidad base, falta trabajar la solicitud. Para soportar los requisitos derivados del concern se requerirán nuevas tablas en la BD, lo que se planifica como trabajo futuro sin afectar la HU en su forma actual.
 
+## **Sobre modificaciones del repositorio**.
+- El presente hito no implicó modificaciones al código, dado que el foco de este mismo fue el ánalisis estructural del repositorio. El trabajo de desarrollo, discusión, redacción y posterior revisión se llevó a cabo en un plazo de una semana por parte del equipo.
