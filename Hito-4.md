@@ -68,5 +68,15 @@ y el riesgo técnico sería que como nuestro backend es una aplicación de un so
 - **Decisión:** Mantener.
 - **Rationale:** Si bien el análisis del Concern 1 (Protección de datos) identifica que los documentos deberían encriptarse antes de almacenarse, esta mejora representa un requisito técnico a abordar en una iteración futura. La HU cumple con su funcionalidad base definida originalmente y no presenta defectos críticos en las pruebas del Hito 3 que obliguen a reformularla. La encriptación de los datos personales se registra como una implementación pendiente, pero no crítica por ahora.
 
+## **HU:** Firma Digital.
+- **Decisión:** Mantener, con ajuste de parámetros de prueba.
+- **Rationale:** Esta HU es clave para el Concern 2 (Plataforma 100% digital), ya que permite completar el flujo de solicitud de crédito sin presencia física. Si bien se ajustaron algunos parámetros para los tests, la HU se mantiene sin cambios funcionales. Se reconoce como trade-off que el uso de un PIN de 6 dígitos como mecanismo de firma presenta riesgo legal (no es equivalente a una Firma Electrónica Avanzada). Este riesgo queda registrado para una iteración futura pero se utiliza como una forma válida hasta el momento. No se registran cambios.
 
+## **HU:** Avisos de cobranza.
+- **Decisión:** Mantener, sin prioridad inmediata.
+- **Rationale:** Esta HU responde al Concern 3 (Comunicación entre plataforma y usuario). Si bien es relevante para garantizar que eventos críticos lleguen al usuario y queden registrados, no se considera prioridad en esta iteración dado el estado actual del desarrollo.
+
+## **HU:** Historial de créditos.
+- **Decisión:** Mantener.
+- **Rationale:** Esta HU también responde al Concern 3. Actualmente registra simulaciones ejecutadas correctamente en el perfil del usuario, cumpliendo su funcionalidad base, falta trabajar la solicitud. Para soportar los requisitos derivados del concern se requerirán nuevas tablas en la BD, lo que se planifica como trabajo futuro sin afectar la HU en su forma actual.
 
