@@ -147,21 +147,37 @@ También sugiere que, cuando sea posible, se restrinja el contenido que se regis
 
 ### Cómo será abordado
 
-Esta recomendación será considerada. En este caso, la mejor solución para el proyecto es **eliminar el log completo de `req.body`**, ya que fue utilizado principalmente para depuración durante el desarrollo y no es necesario para el funcionamiento final del sistema.
+Esta recomendación será considerada. El problema se encontraba en que el código estaba registrando directamente el contenido completo de `req.body` mediante un `console.log`. Esto fue útil durante la etapa de desarrollo para depurar la información recibida por el backend, pero no es recomendable mantenerlo en la versión final del sistema, ya que `req.body` puede contener datos sensibles enviados por el usuario.
 
-El código actual:
+Antes, el código estaba de esta forma:
 
 ```js
 console.log("BODY RECIBIDO:", req.body);
 ```
 
-será eliminado o reemplazado por un mensaje más general que no exponga datos sensibles:
+Este código imprime en consola todo el cuerpo de la solicitud, incluyendo cualquier dato enviado desde el frontend. En este caso, podría incluir información relacionada con el código de verificación u otros datos del usuario. Por eso, SonarQube recomienda evitar este tipo de logs directos y reemplazarlos por registros más controlados y seguros.
+
+Para corregirlo, se eliminó el log completo de `req.body` y se reemplazó por un mensaje más general, que permite saber que la solicitud fue recibida sin exponer directamente la información enviada por el usuario.
+
+El nuevo código quedaría así:
 
 ```js
 console.log("Solicitud de verificación recibida");
 ```
 
-En caso de que sea necesario mantener información para depuración, se registrarán solo datos controlados y no sensibles. Por ejemplo:
+En resumen, el cambio específico consiste en reemplazar esta línea:
+
+```js
+console.log("BODY RECIBIDO:", req.body);
+```
+
+por esta línea:
+
+```js
+console.log("Solicitud de verificación recibida");
+```
+
+En caso de que sea necesario mantener información para depuración, se puede usar un log más estructurado y controlado, registrando solamente datos no sensibles. Por ejemplo:
 
 ```js
 console.log({
@@ -171,7 +187,7 @@ console.log({
 });
 ```
 
-De esta forma, se sigue la recomendación de SonarQube de usar logs más estructurados y evitar exponer directamente contenido enviado por el usuario. Además, se reduce el riesgo de que datos sensibles terminen almacenados en los registros del sistema.
+Con esta modificación se aborda directamente la recomendación de SonarQube, ya que se evita registrar el contenido completo enviado por el usuario. Además, se reduce el riesgo de que datos sensibles queden almacenados en los registros del sistema, manteniendo igualmente información útil para depuración de forma más segura.
 
 ---
 
