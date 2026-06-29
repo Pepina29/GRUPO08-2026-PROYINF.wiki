@@ -13,6 +13,7 @@ Si bien SonarQube detectó otros problemas menores relacionados con tipos de dat
 ### Screenshot del issue
 
 <img width="1600" height="945" alt="Imagen pegada" src="https://github.com/user-attachments/assets/76b72596-ea72-4a35-afde-3c1511195226" />
+
 ### Descripción del problema
 
 El primer issue detectado corresponde a la regla **typescript:S8786**, donde SonarQube recomienda simplificar una expresión regular para reducir su tiempo de ejecución, ya que puede presentar un comportamiento **super-lineal debido a backtracking**.
