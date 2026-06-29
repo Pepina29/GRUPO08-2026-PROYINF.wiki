@@ -14,4 +14,4 @@ Los elementos trabajados son los siguientes:
 * **[Planning Poker - Story Points](Planning-poker-‐-Story-points)**
 * **[Hito 3](Hito-3)**
 * **[Hito 4](Hito-4)**
-
+* **[Hito 5](inspections)**
