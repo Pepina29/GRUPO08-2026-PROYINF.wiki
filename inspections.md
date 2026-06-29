@@ -86,9 +86,8 @@ Con esta modificación se aborda directamente la recomendación de SonarQube, ya
 
 ### Screenshot del issue
 
-> Insertar aquí el screenshot correspondiente al issue de los logs con datos del usuario.
+<img width="1095" height="1030" alt="Imagen pegada (2)" src="https://github.com/user-attachments/assets/9d095e3f-2699-40fb-9743-4d5c17971eb1" />
 
-![Issue logging datos usuario](./issue-user-controlled-logging.png)
 
 ### Descripción del problema
 
