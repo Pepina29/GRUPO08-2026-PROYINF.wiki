@@ -52,11 +52,20 @@ SonarQube recomienda reducir el backtracking de la expresión regular. Entre las
 
 ### Cómo será abordado
 
-Esta recomendación será considerada. Para corregir el problema, se reemplazará la expresión regular por una lógica más explícita y controlada para formatear el RUT. En vez de usar un patrón con *lookahead* y repetición, se puede separar el número del RUT desde derecha a izquierda en grupos de tres dígitos y luego unirlos con puntos.
+Esta recomendación será considerada. El problema se encontraba en la forma en que se estaba formateando el número del RUT, ya que originalmente se utilizaba una expresión regular con *lookahead* para insertar los puntos cada tres dígitos.
 
-De esta forma, se mantiene el mismo resultado visual, pero se evita el posible problema de rendimiento indicado por SonarQube.
+Antes, el código estaba de esta forma:
 
-Una posible solución sería:
+```ts
+const numeroFormateado = numero.replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+return `${numeroFormateado}-${dv}`;
+```
+
+Este código funciona correctamente a nivel visual, ya que transforma un número como `12345678` en `12.345.678`. Sin embargo, SonarQube marca esta expresión regular como una posible fuente de problemas de rendimiento, debido al uso de patrones con anticipación y repetición que podrían generar *backtracking* innecesario.
+
+Para corregirlo, se reemplazará esa expresión regular por una función más explícita y controlada, que separa el número del RUT desde derecha a izquierda en grupos de tres dígitos y luego los une con puntos.
+
+El nuevo código quedaría así:
 
 ```ts
 const formatearNumeroRut = (numero: string) => {
@@ -67,18 +76,30 @@ const formatearNumeroRut = (numero: string) => {
     partes.unshift(numero.slice(inicio, i));
   }
 
-  return partes.join('.');
+  return partes.join(".");
 };
 ```
 
-Luego, el código quedaría de forma más simple:
+Luego, el formateo del RUT se simplifica de la siguiente manera:
 
 ```ts
 const numeroFormateado = formatearNumeroRut(numero);
 return `${numeroFormateado}-${dv}`;
 ```
 
-Con esta modificación se aborda directamente la recomendación de SonarQube, ya que se elimina la expresión regular que podía generar backtracking innecesario.
+En resumen, el cambio específico consiste en reemplazar esta línea:
+
+```ts
+const numeroFormateado = numero.replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+```
+
+por esta lógica:
+
+```ts
+const numeroFormateado = formatearNumeroRut(numero);
+```
+
+Con esta modificación se mantiene el mismo resultado visual del RUT, pero se elimina la expresión regular marcada por SonarQube, abordando directamente la recomendación y evitando posibles problemas de rendimiento.
 
 ---
 
