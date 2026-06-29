@@ -205,6 +205,11 @@ En resumen, se decidió priorizar las recomendaciones que tienen mayor impacto e
 
 ---
 
+### Resultados
+<img width="1186" height="409" alt="Imagen pegada (3)" src="https://github.com/user-attachments/assets/eac01568-d88d-4b66-b83d-3aad96c20d49" />
+
+---
+
 ## Conclusión
 
 La inspección realizada con SonarQube permitió identificar problemas relevantes dentro del proyecto. Los dos issues seleccionados fueron considerados importantes porque se relacionan con aspectos críticos de calidad: rendimiento, confiabilidad y seguridad.
