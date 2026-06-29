@@ -12,8 +12,6 @@ Si bien SonarQube detectó otros problemas menores relacionados con tipos de dat
 
 ### Screenshot del issue
 
-> Insertar aquí el screenshot correspondiente al issue de la expresión regular.
-![Issue expresión regular](./issue-regex-backtracking.png)
 <img width="1600" height="945" alt="Imagen pegada" src="https://github.com/user-attachments/assets/76b72596-ea72-4a35-afde-3c1511195226" />
 ### Descripción del problema
 
