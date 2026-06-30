@@ -218,7 +218,7 @@ El primer issue será corregido reemplazando una expresión regular potencialmen
 
 Estas mejoras permiten reducir riesgos en el sistema, mejorar la calidad del código y dejar registro de decisiones técnicas tomadas a partir de las recomendaciones entregadas por SonarQube.
 
-# Re-estimación de Historias de Usuario — Hito 5
+# Re-estimación de Historias de Usuario.
  
 Con la experiencia recolectada a lo largo del desarrollo del proyecto, en el Hito 5 se realizó nuevamente una sesión de Planning Poker utilizando la secuencia de Fibonacci nuevamente, debido a que anteriormente mostró resultados, mientras que el error fue más humano que del sistema. Gracias a la reutilización de un sistema ya conocido se pudo obtener una re-estimación más precisa y fundamentada de las historias de usuario, tanto de las que ya fueron implementadas como de las que aún no.
  
